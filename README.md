@@ -9,6 +9,16 @@ https://www.gdev.info/
 
 ## 💼 Work Experience
 
+## Middlesbrough College - HP MC Crew IT Technician
+**20th July 2026 - Present**
+- Managing assets and documenting any updates
+- Diagnosing issues with devices and resolve them
+- Assisting with incoming deliveries, ensuring new assets are taken to correct location
+- Setting up workstations and devices intended for student use
+- Meeting strict deadlines
+- Repairing modular Ethernet wall sockets
+
+
 ### Ghost Innovations Ltd - Junior Software Assistant  
 **29 January 2025 – Present (Industry Placement)**
 
